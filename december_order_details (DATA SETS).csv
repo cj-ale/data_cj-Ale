@@ -1,0 +1,66 @@
+Order ID,Order Date,Customer ID,Customer Name,Address,City,State,Country/Region,Salesperson,Region,Shipped Date,Shipper Name,Ship Name,Ship City,Ship State,Ship Country/Region,Product Name,Category,Unit Price,Quantity,Revenue,Shipping Fee
+1401,12/26/23,5365,Company CC,789 29th Street,Denver,CO,USA,Jan Kotas,West,12/28/23,Shipping Company C,Elizabeth Andersen,Denver,CO,USA,Clam Chowder,Soups,9.65,72,694.80,72.95
+1379,12/06/23,8183,Company Z,789 26th Street,Miami,FL,USA,Anne Larsen,South,12/08/23,Shipping Company B,Ming-Yang Xie,Miami,FL,USA,Curry Sauce,Sauces,40.00,25,1000.00,96.00
+1395,12/09/23,8850,Company Y,789 25th Street,Chicago,IL,USA,Laura Giussani,East,12/11/23,Shipping Company A,John Rodman,Chicago,IL,USA,Mozzarella,Dairy Products,34.80,18,626.40,61.39
+1404,12/06/23,8183,Company Z,789 26th Street,Miami,FL,USA,Anne Larsen,South,12/08/23,Shipping Company C,Ming-Yang Xie,Miami,FL,USA,Chocolate,Candy,12.75,100,1275.00,122.40
+1409,12/08/23,6188,Company K,123 11th Street,Miami,FL,USA,Anne Larsen,South,12/10/23,Shipping Company C,Run Liu,Miami,FL,USA,Mozzarella,Dairy Products,34.80,29,1009.20,300.85
+1413,12/03/23,2611,Company A,123 1st Street,Seattle,WA,USA,Nancy Freehafer,North,12/05/23,Shipping Company B,Christina Lee,Seattle,WA,USA,Curry Sauce,Sauces,40.00,29,1160.00,239.12
+1397,12/08/23,6188,Company K,123 11th Street,Miami,FL,USA,Anne Larsen,South,12/10/23,Shipping Company B,Run Liu,Miami,FL,USA,Curry Sauce,Sauces,40.00,82,3280.00,318.16
+1378,12/03/23,2611,Company A,123 1st Street,Seattle,WA,USA,Nancy Freehafer,North,12/05/23,Shipping Company B,Christina Lee,Seattle,WA,USA,Clam Chowder,Soups,9.65,89,858.85,81.59
+1369,12/27/23,8114,Company H,123 8th Street,Portland,OR,USA,Nancy Freehafer,North,12/29/23,Shipping Company B,Peter Krschne,Portland,OR,USA,Dried Plums,Dried Fruit & Nuts,3.50,60,210.00,20.16
+1419,12/10/23,5240,Company I,123 9th Street,Salt Lake City,UT,USA,Robert Zare,West,12/12/23,Shipping Company A,Amritansh Raghav,Salt Lake City,UT,USA,Dried Plums,Dried Fruit & Nuts,3.50,96,336.00,21.32
+1430,12/06/23,8183,Company Z,789 26th Street,Miami,FL,USA,Anne Larsen,South,12/08/23,Shipping Company C,Ming-Yang Xie,Miami,FL,USA,Dried Apples,Dried Fruit & Nuts,53.00,68,3604.00,225.62
+1371,12/04/23,1550,Company AA,789 27th Street,Las Vegas,NV,USA,Mariya Sergienko,West,12/06/23,Shipping Company A,Sven Mortensen,Las Vegas,NV,USA,Dried Apples,Dried Fruit & Nuts,53.00,83,4399.00,461.90
+1403,12/29/23,8498,Company L,123 12th Street,Las Vegas,NV,USA,Mariya Sergienko,West,12/31/23,Shipping Company B,Francisco Perez-Olaeta,Las Vegas,NV,USA,Beer,Beverages,14.00,10,140.00,13.86
+1392,12/28/23,9440,Company G,123 7th Street,Boise,ID,USA,Nancy Freehafer,North,12/30/23,Shipping Company C,Roland Wacker,Boise,ID,USA,Clam Chowder,Soups,9.65,38,366.70,36.67
+1414,12/06/23,8183,Company Z,789 26th Street,Miami,FL,USA,Anne Larsen,South,12/08/23,Shipping Company B,Ming-Yang Xie,Miami,FL,USA,Curry Sauce,Sauces,40.00,29,1160.00,31.00
+1428,12/29/23,8498,Company L,123 12th Street,Las Vegas,NV,USA,Mariya Sergienko,West,12/31/23,Shipping Company B,Francisco Perez-Olaeta,Las Vegas,NV,USA,Fruit Cocktail,Fruit & Veg,39.00,41,1599.00,193.01
+1391,12/01/23,7975,Company F,123 6th Street,Milwaukee,WI,USA,Michael Neipper,North,12/03/23,Shipping Company C,Karen Toh,Milwaukee,WI,USA,Green Tea,Beverages,2.99,17,50.83,5.13
+1426,12/25/23,2053,Company C,123 3rd Street,Los Angeles,CA,USA,Mariya Sergienko,West,12/27/23,Shipping Company A,Soo Jung Lee,Los Angeles,CA,USA,Cajun Seasoning,Condiments,22.00,74,1628.00,84.48
+1393,12/28/23,9440,Company G,123 7th Street,Boise,ID,USA,Nancy Freehafer,North,12/30/23,Shipping Company C,Roland Wacker,Boise,ID,USA,Crab Meat,Canned Meat,18.40,25,460.00,45.54
+1386,12/10/23,5240,Company I,123 9th Street,Salt Lake City,UT,USA,Robert Zare,West,12/12/23,Shipping Company A,Amritansh Raghav,Salt Lake City,UT,USA,Chocolate Biscuits Mix,Baked Goods & Mixes,9.20,60,552.00,56.86
+1372,12/04/23,1550,Company AA,789 27th Street,Las Vegas,NV,USA,Mariya Sergienko,West,12/06/23,Shipping Company A,Sven Mortensen,Las Vegas,NV,USA,Dried Plums,Dried Fruit & Nuts,3.50,75,262.50,26.25
+1417,12/10/23,5240,Company I,123 9th Street,Salt Lake City,UT,USA,Robert Zare,West,12/12/23,Shipping Company B,Amritansh Raghav,Salt Lake City,UT,USA,Almonds,Dried Fruit & Nuts,10.00,81,810.00,62.83
+1389,12/01/23,7975,Company F,123 6th Street,Milwaukee,WI,USA,Michael Neipper,North,12/03/23,Shipping Company C,Karen Toh,Milwaukee,WI,USA,Chai,Beverages,18.00,64,1152.00,118.66
+1381,12/08/23,6188,Company K,123 11th Street,Miami,FL,USA,Anne Larsen,South,12/10/23,Shipping Company C,Run Liu,Miami,FL,USA,Chocolate,Candy,12.75,36,459.00,45.44
+1411,12/29/23,8498,Company L,123 12th Street,Las Vegas,NV,USA,Mariya Sergienko,West,12/31/23,Shipping Company B,Francisco Perez-Olaeta,Las Vegas,NV,USA,Mozzarella,Dairy Products,34.80,29,1009.20,23.00
+1406,12/04/23,1550,Company AA,789 27th Street,Las Vegas,NV,USA,Mariya Sergienko,West,12/06/23,Shipping Company A,Sven Mortensen,Las Vegas,NV,USA,Marmalade,"Jams, Preserves",81.00,62,5022.00,117.94
+1384,12/10/23,5240,Company I,123 9th Street,Salt Lake City,UT,USA,Robert Zare,West,12/12/23,Shipping Company A,Amritansh Raghav,Salt Lake City,UT,USA,Boysenberry Spread,"Jams, Preserves",25.00,84,2100.00,220.50
+1412,12/03/23,2611,Company A,123 1st Street,Seattle,WA,USA,Nancy Freehafer,North,12/05/23,Shipping Company B,Christina Lee,Seattle,WA,USA,Syrup,Condiments,10.00,49,490.00,90.25
+1420,12/11/23,3999,Company J,123 10th Street,Chicago,IL,USA,Laura Giussani,East,12/13/23,Shipping Company C,Anna Bedecs,Chicago,IL,USA,Curry Sauce,Sauces,40.00,81,3240.00,378.00
+1387,12/11/23,3999,Company J,123 10th Street,Chicago,IL,USA,Laura Giussani,East,12/13/23,Shipping Company C,Anna Bedecs,Chicago,IL,USA,Dried Plums,Dried Fruit & Nuts,3.50,67,234.50,22.75
+1400,12/26/23,5365,Company CC,789 29th Street,Denver,CO,USA,Jan Kotas,West,12/28/23,Shipping Company C,Elizabeth Andersen,Denver,CO,USA,Olive Oil,Oil,21.35,49,1046.15,106.71
+1410,12/04/23,1550,Company AA,789 27th Street,Las Vegas,NV,USA,Mariya Sergienko,West,12/06/23,Shipping Company C,Sven Mortensen,Las Vegas,NV,USA,Mozzarella,Dairy Products,34.80,29,1009.20,9.00
+1398,12/08/23,6188,Company K,123 11th Street,Miami,FL,USA,Anne Larsen,South,12/10/23,Shipping Company B,Run Liu,Miami,FL,USA,Chocolate Biscuits Mix,Baked Goods & Mixes,9.20,47,432.40,41.51
+1382,12/10/23,5240,Company I,123 9th Street,Salt Lake City,UT,USA,Robert Zare,West,12/12/23,Shipping Company B,Amritansh Raghav,Salt Lake City,UT,USA,Green Tea,Beverages,2.99,93,278.07,26.42
+1376,12/04/23,1550,Company AA,789 27th Street,Las Vegas,NV,USA,Mariya Sergienko,West,12/06/23,Shipping Company C,Sven Mortensen,Las Vegas,NV,USA,Chocolate Biscuits Mix,Baked Goods & Mixes,9.20,97,892.40,93.70
+1399,12/25/23,2053,Company C,123 3rd Street,Los Angeles,CA,USA,Mariya Sergienko,West,12/27/23,Shipping Company A,Soo Jung Lee,Los Angeles,CA,USA,Scones,Baked Goods & Mixes,10.00,99,990.00,99.00
+1388,12/11/23,3999,Company J,123 10th Street,Chicago,IL,USA,Laura Giussani,East,12/13/23,Shipping Company C,Anna Bedecs,Chicago,IL,USA,Green Tea,Beverages,2.99,48,143.52,13.63
+1421,12/01/23,7975,Company F,123 6th Street,Milwaukee,WI,USA,Michael Neipper,North,12/03/23,Shipping Company C,Karen Toh,Milwaukee,WI,USA,Crab Meat,Canned Meat,18.40,88,1619.20,148.14
+1425,12/08/23,6188,Company K,123 11th Street,Miami,FL,USA,Anne Larsen,South,12/10/23,Shipping Company B,Run Liu,Miami,FL,USA,Chocolate,Candy,12.75,67,854.25,82.88
+1390,12/01/23,7975,Company F,123 6th Street,Milwaukee,WI,USA,Michael Neipper,North,12/03/23,Shipping Company C,Karen Toh,Milwaukee,WI,USA,Coffee,Beverages,46.00,82,3772.00,392.29
+1408,12/12/23,5752,Company BB,789 28th Street,Memphis,TN,USA,Anne Larsen,South,12/14/23,Shipping Company B,Thomas Axen,Memphis,TN,USA,Long Grain Rice,Grains,7.00,91,637.00,8.00
+1385,12/10/23,5240,Company I,123 9th Street,Salt Lake City,UT,USA,Robert Zare,West,12/12/23,Shipping Company A,Amritansh Raghav,Salt Lake City,UT,USA,Cajun Seasoning,Condiments,22.00,72,1584.00,150.48
+1418,12/07/23,8420,Company D,123 4th Street,New York,NY,USA,Andrew Cencini,East,12/09/23,Shipping Company B,John Edwards,New York,NY,USA,Almonds,Dried Fruit & Nuts,10.00,81,810.00,33.00
+1370,12/04/23,1550,Company AA,789 27th Street,Las Vegas,NV,USA,Mariya Sergienko,West,12/06/23,Shipping Company A,Sven Mortensen,Las Vegas,NV,USA,Dried Pears,Dried Fruit & Nuts,30.00,81,2430.00,255.15
+1416,12/08/23,6188,Company K,123 11th Street,Miami,FL,USA,Anne Larsen,South,12/10/23,Shipping Company C,Run Liu,Miami,FL,USA,Curry Sauce,Sauces,40.00,29,1160.00,34.00
+1375,12/08/23,6188,Company K,123 11th Street,Miami,FL,USA,Anne Larsen,South,12/10/23,Shipping Company C,Run Liu,Miami,FL,USA,Chocolate Biscuits Mix,Baked Goods & Mixes,9.20,28,257.60,24.47
+1383,12/07/23,8420,Company D,123 4th Street,New York,NY,USA,Andrew Cencini,East,12/09/23,Shipping Company B,John Edwards,New York,NY,USA,Coffee,Beverages,46.00,64,2944.00,279.68
+1429,12/06/23,8183,Company Z,789 26th Street,Miami,FL,USA,Anne Larsen,South,12/08/23,Shipping Company C,Ming-Yang Xie,Miami,FL,USA,Dried Pears,Dried Fruit & Nuts,30.00,12,360.00,200.85
+1407,12/04/23,1550,Company AA,789 27th Street,Las Vegas,NV,USA,Mariya Sergienko,West,12/06/23,Shipping Company A,Sven Mortensen,Las Vegas,NV,USA,Long Grain Rice,Grains,7.00,91,637.00,13.72
+1427,12/26/23,5365,Company CC,789 29th Street,Denver,CO,USA,Jan Kotas,West,12/28/23,Shipping Company C,Elizabeth Andersen,Denver,CO,USA,Boysenberry Spread,"Jams, Preserves",25.00,24,600.00,164.15
+1402,12/26/23,5365,Company CC,789 29th Street,Denver,CO,USA,Jan Kotas,West,12/28/23,Shipping Company C,Elizabeth Andersen,Denver,CO,USA,Crab Meat,Canned Meat,18.40,99,1821.60,191.27
+1405,12/27/23,8114,Company H,123 8th Street,Portland,OR,USA,Nancy Freehafer,North,12/29/23,Shipping Company B,Peter Krschne,Portland,OR,USA,Chocolate,Candy,12.75,100,1275.00,27.00
+1424,12/06/23,8183,Company Z,789 26th Street,Miami,FL,USA,Anne Larsen,South,12/08/23,Shipping Company B,Ming-Yang Xie,Miami,FL,USA,Chocolate,Candy,12.75,41,522.75,43.78
+1423,12/09/23,8850,Company Y,789 25th Street,Chicago,IL,USA,Laura Giussani,East,12/11/23,Shipping Company A,John Rodman,Chicago,IL,USA,Clam Chowder,Soups,9.65,34,328.10,68.58
+1373,12/12/23,5752,Company BB,789 28th Street,Memphis,TN,USA,Anne Larsen,South,12/14/23,Shipping Company B,Thomas Axen,Memphis,TN,USA,Chai,Beverages,18.00,97,1746.00,183.33
+1368,12/27/23,8114,Company H,123 8th Street,Portland,OR,USA,Nancy Freehafer,North,12/29/23,Shipping Company B,Peter Krschne,Portland,OR,USA,Beer,Beverages,14.00,19,266.00,25.80
+1396,12/06/23,8183,Company Z,789 26th Street,Miami,FL,USA,Anne Larsen,South,12/08/23,Shipping Company B,Ming-Yang Xie,Miami,FL,USA,Beer,Beverages,14.00,85,1190.00,115.43
+1377,12/29/23,8498,Company L,123 12th Street,Las Vegas,NV,USA,Mariya Sergienko,West,12/31/23,Shipping Company B,Francisco Perez-Olaeta,Las Vegas,NV,USA,Chocolate,Candy,12.75,23,293.25,29.33
+1394,12/09/23,8850,Company Y,789 25th Street,Chicago,IL,USA,Laura Giussani,East,12/11/23,Shipping Company A,John Rodman,Chicago,IL,USA,Ravioli,Pasta,19.50,85,1657.50,165.75
+1422,12/28/23,9440,Company G,123 7th Street,Boise,ID,USA,Nancy Freehafer,North,12/30/23,Shipping Company C,Roland Wacker,Boise,ID,USA,Coffee,Beverages,46.00,92,4232.00,365.15
+1432,12/03/23,2611,Company A,123 1st Street,Seattle,WA,USA,Nancy Freehafer,North,12/05/23,Shipping Company C,Christina Lee,Seattle,WA,USA,Green Tea,Beverages,2.99,12,35.88,17.04
+1380,12/28/23,9440,Company G,123 7th Street,Boise,ID,USA,Nancy Freehafer,North,12/30/23,Shipping Company C,Roland Wacker,Boise,ID,USA,Coffee,Beverages,46.00,19,874.00,89.15
+1374,12/12/23,5752,Company BB,789 28th Street,Memphis,TN,USA,Anne Larsen,South,12/14/23,Shipping Company B,Thomas Axen,Memphis,TN,USA,Coffee,Beverages,46.00,61,2806.00,291.82
+1415,12/28/23,9440,Company G,123 7th Street,Boise,ID,USA,Nancy Freehafer,North,12/30/23,Shipping Company C,Roland Wacker,Boise,ID,USA,Curry Sauce,Sauces,40.00,29,1160.00,20.00
+1431,12/04/23,1550,Company AA,789 27th Street,Las Vegas,NV,USA,Mariya Sergienko,West,12/06/23,Shipping Company C,Sven Mortensen,Las Vegas,NV,USA,Gnocchi,Pasta,38.00,33,1254.00,175.03
